@@ -1,0 +1,33 @@
+{
+  "required_api_version": "^2.0.0",
+  "name": "VSCode Projects",
+  "description": "Open your project repositories with VSCode IDE",
+  "developer_name": "antonio-jsx",
+  "icon": "images/icon.png",
+  "options": {
+    "query_debounce": 0.05
+  },
+  "preferences": [
+    {
+      "id": "project_paths",
+      "type": "text",
+      "name": "Project Paths",
+      "description": "Comma-separated paths to your project folders (e.g., ~/Projects, ~/Work)",
+      "default_value": ""
+    },
+    {
+      "id": "vc_command",
+      "type": "text",
+      "name": "VSCode Command",
+      "description": "Path to the VSCode binary",
+      "default_value": "/usr/bin/code"
+    },
+    {
+      "id": "keyword_vc",
+      "type": "keyword",
+      "name": "Keyword",
+      "description": "Keyword to trigger VSCode project search",
+      "default_value": "vc"
+    }
+  ]
+}
